@@ -1,0 +1,35 @@
+*{margin: 0; padding: 0;}
+body{background-color:black ; font-family: Arial, Helvetica, sans-serif;}
+header{position: fixed;display: flex;justify-content: space-between;z-index: 100;width: 100%;top: 0;left: 0;}
+header div{display: flex;gap: 12px;margin-top: 8px;justify-content: center;}
+header div a{display: flex;gap: 5px;text-decoration: none;color:black;background-color:#C9A227;font-size: 20px;
+    margin-top: 8px;border-radius: 15px;align-items:center;margin-right:30px;padding: 5px;}
+
+header img{margin-left: 12px;width: 50px;height:auto;border-radius: 50px;}
+.hero{position: relative; width: 100%;height: 100vh;overflow: hidden;}
+.hero video{position: absolute; width: 100%; height: 100%;object-fit: cover;z-index: 1;}
+.hero .text{position:relative; display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;
+    z-index: 20;color:white; width: 100%; height: 100%;}
+.text h1{color: #C9A227;font-size: 30px;font-weight: bold;}
+.text .btn{background-color:#C9A227;color: black;border-radius: 15px;border: none;font-size: 18px;padding: 12px 25px;}
+ button{background-color:white;color: black;border-radius: 15px;border: none;font-size: 18px;padding: 12px 25px;}
+.main{display: flex; flex-direction: column; gap: 100px;justify-content: center;align-items: center;}
+.main article {display: flex; gap:20px;align-items: center;width: 700px;height: 450px;background-color:black;
+    justify-content: center; color: white;border-radius: 20px;border:1px solid #C9A227}
+
+.main img{width: 50%; height:auto;border-radius: 20px;}
+.main article div{width: 50%; margin-left: 12px ;}
+.price{color: #C9A227;font-size: 24px;font-weight: bold;margin-bottom: 5px;margin-top: 2px;}
+.aaa {display: flex;gap: 14px;justify-content: center;align-items: center}
+.aaa a{background-color: #C9A227;color: black;text-decoration: none;font-weight: bold;border-radius: 15px;padding: 15px;}
+h1{color: #C9A227;font-size: 25px;margin-left: 6px;}
+main{display: grid;grid-template-columns: repeat(2, 1fr);gap: 20px;}
+main article{border-radius: 20px;}
+main article img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;top: o;left: o;
+}
+h2{color: white;}
+.main img:hover{transform: scale(1.1);}
+header div a:hover{color: white;}
